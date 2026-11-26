@@ -1,0 +1,28 @@
+{
+  "name": "node-red-contrib-taiponrock",
+  "version": "1.0.0",
+  "description": "test node",
+  "keywords": [
+    "node-red"
+  ],
+  "homepage": "https://github.com/tessnimsellami/node-red-contrib-taiponrock#readme",
+  "bugs": {
+    "url": "https://github.com/tessnimsellami/node-red-contrib-taiponrock/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tessnimsellami/node-red-contrib-taiponrock.git"
+  },
+  "license": "Apache-2.0",
+  "author": "sellami",
+  "type": "commonjs",
+  "main": "node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "node-red": {
+    "nodes": {
+      "tessnim": "node.js"
+    }
+  }
+}
